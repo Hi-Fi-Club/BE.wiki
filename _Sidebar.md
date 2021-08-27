@@ -1,6 +1,6 @@
 <h1>📆 Planning</h1>
 <ul>
-  <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/Tech-Stack">🛠 Tech Stack</a></li>
+  <li><a href="https://github.com/Hi-Fi-Club/BE/wiki/Tech-Stack">🛠 Tech Stack</a></li>
   <li>
     <a href="https://www.figma.com/file/Qj2sTjNXQttMfMqSzppaPm/Prototype?node-id=0%3A1">🧑🏻‍🎨 Wireframe (Figma)</a
     >
@@ -14,6 +14,6 @@
 </ul>
 <h1>🧚🏻 Ground Rule</h1>
 <ul>
-  <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/Git-Strategy">🌹 Git Strategy</a></li>
-  <li><a href="https://github.com/Hi-Fi-Club/FE/wiki/Code-Convention">🌼 Code Convention</a></li>
+  <li><a href="https://github.com/Hi-Fi-Club/BE/wiki/Git-Strategy">🌹 Git Strategy</a></li>
+  <li><a href="https://github.com/Hi-Fi-Club/BE/wiki/Code-Convention">🌼 Code Convention</a></li>
 </ul>
