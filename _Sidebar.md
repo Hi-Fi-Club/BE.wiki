@@ -17,3 +17,7 @@
   <li><a href="https://github.com/Hi-Fi-Club/BE/wiki/Git-Strategy">🌹 Git Strategy</a></li>
   <li><a href="https://github.com/Hi-Fi-Club/BE/wiki/Code-Convention">🌼 Code Convention</a></li>
 </ul>
+<h1>🏢 Structure</h1>
+<ul>
+  <li><a href="https://github.com/Hi-Fi-Club/BE/wiki/ERD">📃 ERD</a></li>
+</ul>
