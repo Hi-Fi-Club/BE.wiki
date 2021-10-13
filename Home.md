@@ -11,3 +11,6 @@
 | <img src="https://avatars.githubusercontent.com/u/45054467?v=4" width=120 /> | <img src="https://avatars.githubusercontent.com/u/64007131?v=4" width=120/> |
 | :--------------------------------------------------------------------------: | :-------------------------------------------------------------------------: |
 |              [Robin (malatang)](https://github.com/malaheaven)               |                     [Tree](https://github.com/choitree)                     |
+
+### 배포 주소
+http://ec2-15-164-119-79.ap-northeast-2.compute.amazonaws.com/api
